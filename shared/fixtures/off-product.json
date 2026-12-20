@@ -1,0 +1,17 @@
+{
+ "status": 1,
+ "product": {
+  "brands": "Ferrero",
+  "nutriments": {
+   "energy-kcal_100g": 539,
+   "energy-kj_100g": 2228,
+   "energy_100g": 2228,
+   "proteins_100g": 6.3,
+   "carbohydrates_100g": 57.5,
+   "fat_100g": 30.9
+  },
+  "nutrition_data": "on",
+  "nutrition_data_prepared_per": "100g",
+  "product_name": "Nutella"
+ }
+}

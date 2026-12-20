@@ -1,0 +1,4 @@
+APP_PASSCODE=choose-something-long
+ANTHROPIC_API_KEY=sk-ant-...
+USDA_API_KEY=
+CLAUDE_MODEL=claude-opus-5-5
